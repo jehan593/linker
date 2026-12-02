@@ -25,7 +25,7 @@ so links tapped anywhere open this chooser first.
 ## Build
 
 ```sh
-./gradlew assembleRelease   # app/build/outputs/apk/release/app-release.apk
+./gradlew assembleDebug   # app/build/outputs/apk/debug/app-debug.apk
 ```
 
 Requires an Android SDK path in `local.properties` (`sdk.dir=...`).
